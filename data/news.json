@@ -2,6 +2,42 @@
   "_how_to_edit": "Newest first. 'date' is YYYY-MM. 'tag' is one of Paper, Award, Funding, Event, Press (new tags appear automatically). 'text' may contain simple HTML links. Optional 'images': [{src, alt}].",
   "news": [
     {
+      "date": "2026-12",
+      "tag": "Defense",
+      "title": "Victor Pryakhin defends his PhD thesis",
+      "text": "Congratulations to Victor Pryakhin, who successfully defended his PhD thesis, “Machine learning for allosteric site prediction”, on December 14, 2026. Well done, Victor!",
+      "images": [
+        {
+          "src": "images/opt/news/defenses/victor_defense.webp",
+          "alt": "Victor Pryakhin, PhD defense announcement"
+        }
+      ]
+    },
+    {
+      "date": "2026-12",
+      "tag": "Defense",
+      "title": "Omid Mokhtari defends his PhD thesis",
+      "text": "Congratulations to Omid Mokhtari, who successfully defended his PhD thesis, “Dynamics-aware geometric deep learning for biomolecular interactions”, on December 10, 2026. Well done, Omid!",
+      "images": [
+        {
+          "src": "images/opt/news/defenses/omid_defense.webp",
+          "alt": "Omid Mokhtari, PhD defense announcement"
+        }
+      ]
+    },
+    {
+      "date": "2026-12",
+      "tag": "Defense",
+      "title": "Margot Weber defends her PhD thesis",
+      "text": "Congratulations to Margot Weber, who successfully defended her PhD thesis, “Molecular insights into heparan sulfate biology: β3GalT6 structure and glypican–sonic hedgehog interactions”, on December 8, 2026. Her work was carried out at the Institute of Structural Biology (IBS) in Grenoble, supervised by Hugues Lortat-Jacob and Rebekka Wild and co-supervised by Hamed Khakzad (DELTA). Well done, Margot!",
+      "images": [
+        {
+          "src": "images/opt/news/defenses/margot_defense.webp",
+          "alt": "Margot Weber presenting her PhD thesis defense"
+        }
+      ]
+    },
+    {
       "date": "2026-11",
       "tag": "Press",
       "title": "Yasaman featured in “Elles font le numérique” #39",
