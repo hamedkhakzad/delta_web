@@ -182,11 +182,12 @@
   var pubState = { q: '', journal: '', type: '' }, pubs = [];
   function pubType(p) {
     var j = p.journal || '';
+    if (/^patent/i.test(j)) return 'patent';
     if (/rxiv|preprint/i.test(j)) return 'preprint';
     if (/workshop|symposium|conference|proceedings|chapter|macromolecular protein complexes/i.test(j)) return 'workshop';
     return 'journal';
   }
-  var PUB_TYPES = { journal: 'Journal articles', preprint: 'Preprints', workshop: 'Workshops & chapters' };
+  var PUB_TYPES = { journal: 'Journal articles', preprint: 'Preprints', workshop: 'Workshops & chapters', patent: 'Patents' };
   function plainDoi(v) {                              // accepts "10.x/y", a doi.org URL, or the old <a> snippet
     var m = String(v || '').match(/10\.\d{4,9}\/[^\s"'<>]+/);
     return m ? m[0] : '';
@@ -218,7 +219,7 @@
     var tc = {}; pubs.forEach(function (p) { tc[p.type] = (tc[p.type] || 0) + 1; });
     var types = $('#pub-types');
     types.innerHTML = '<button type="button" class="chip is-active" data-type="">All <span class="n">' + pubs.length + '</span></button>' +
-      ['journal', 'preprint', 'workshop'].filter(function (t) { return tc[t]; }).map(function (t) {
+      ['journal', 'preprint', 'workshop', 'patent'].filter(function (t) { return tc[t]; }).map(function (t) {
         return '<button type="button" class="chip" data-type="' + t + '">' + PUB_TYPES[t] + ' <span class="n">' + tc[t] + '</span></button>';
       }).join('');
     $$('.chip', types).forEach(function (b) {

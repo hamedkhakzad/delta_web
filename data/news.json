@@ -3,6 +3,12 @@
   "news": [
     {
       "date": "2026-12",
+      "tag": "Paper",
+      "title": "Community review: Good Practices for Molecular Dynamics Simulations in the Era of FAIR Data",
+      "text": "Congratulations to Yasaman for contributing to the new community review “Good Practices for Molecular Dynamics Simulations in the Era of FAIR Data”, published in WIREs Computational Molecular Science (volume 16, issue 16). <a href=\"https://doi.org/10.1002/wcms.70100\" rel=\"noopener noreferrer\" target=\"_blank\">Read the paper</a>."
+    },
+    {
+      "date": "2026-12",
       "tag": "Defense",
       "title": "Victor Pryakhin defends his PhD thesis",
       "text": "Congratulations to Victor Pryakhin, who successfully defended his PhD thesis, “Machine learning for allosteric site prediction”, on December 14, 2026. Well done, Victor!",

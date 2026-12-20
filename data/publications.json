@@ -1,6 +1,27 @@
 {
   "publications": [
     {
+      "title": "Good Practices for Molecular Dynamics Simulations in the Era of FAIR Data",
+      "authors": "Adam Hospital, Miłosz Wieczór, Samia Aci-Sèche, Federica Battistini, Sudarshan Behera, Adam Bellaïche, Daniel Beltrán, Philip C. Biggin, Lars V. Bock, …, Yasaman Karami, …, Kirill Zinovjev, Modesto Orozco",
+      "year": "2026",
+      "journal": "WIREs Computational Molecular Science",
+      "doi": "10.1002/wcms.70100",
+      "link": "https://wires.onlinelibrary.wiley.com/doi/10.1002/wcms.70100",
+      "tags": []
+    },
+    {
+      "title": "Antibodies against streptococcal M protein",
+      "authors": "Bill Pontus Nordenfelt, Anders Johan Malmström, Wael Gabriel Bahnan, Lotta Johanna Oksanen Happonen, Hamed Khakzad, Oonagh Shannon, Lars Henrik Björck, Lars Gustav Malmström",
+      "year": "2026",
+      "journal": "Patent US 12807685 B2",
+      "doi": "",
+      "link": "https://patents.google.com/patent/US12807685B2/en",
+      "tags": [
+        "Published 24 Nov 2026",
+        "Application 18245884"
+      ]
+    },
+    {
       "title": "SIMORGH: Ensemble-Aware Geometric Deep Learning for Apo-State and Cryptic Ligand Binding Site Prediction",
       "authors": "Omid Mokhtari, Amirhossein Naghsh Nilchi, Björn Grüning, Yasaman Karami, Hamed Khakzad",
       "year": "2026",
